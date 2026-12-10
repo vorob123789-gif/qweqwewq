@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин «Техника» — страница на grid</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page">
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1 class="logo">Техника</h1>
+        <nav class="nav">
+            <a href="#">Каталог</a>
+            <a href="#">Доставка</a>
+            <a href="#">Гарантия</a>
+            <a href="#">Контакты</a>
+        </nav>
+    </header>
+
+    <!-- SIDEBAR (фильтры) -->
+    <aside class="sidebar">
+        <h2 class="sidebar__title">Фильтры</h2>
+        <ul class="filters">
+            <li><a href="#">Цена до 50 000 ₽</a></li>
+            <li><a href="#">Бренд: Apple</a></li>
+            <li><a href="#">Бренд: Samsung</a></li>
+            <li><a href="#">В наличии</a></li>
+            <li><a href="#">Со скидкой</a></li>
+            <li><a href="#">Новинки</a></li>
+        </ul>
+    </aside>
+
+    <!-- MAIN (каталог) -->
+    <main class="main">
+        <h2 class="main__title">Каталог товаров</h2>
+
+        <div class="catalog">
+
+            <!-- Featured — товар дня -->
+            <article class="card card--featured">
+                <div class="card__media card__media--blue">Смартфон</div>
+                <h3 class="card__title">Смартфон Galaxy X</h3>
+                <p class="card__desc">Флагман с OLED-экраном 6.8" и камерой 108 Мп.</p>
+                <div class="card__footer">
+                    <span class="card__price">−20% 79 990 ₽</span>
+                    <button class="card__btn">В корзину</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card__media card__media--green">Ноутбук</div>
+                <h3 class="card__title">Ноутбук Air 14</h3>
+                <p class="card__desc">Лёгкий, 16 ГБ ОЗУ, 512 ГБ SSD.</p>
+                <div class="card__footer">
+                    <span class="card__price">89 990 ₽</span>
+                    <button class="card__btn">В корзину</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card__media card__media--orange">Наушники</div>
+                <h3 class="card__title">Наушники Pulse</h3>
+                <p class="card__desc">Беспроводные, шумоподавление.</p>
+                <div class="card__footer">
+                    <span class="card__price">12 990 ₽</span>
+                    <button class="card__btn">В корзину</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card__media card__media--purple">Планшет</div>
+                <h3 class="card__title">Планшет Tab 11</h3>
+                <p class="card__desc">11", 128 ГБ, стилус в комплекте.</p>
+                <div class="card__footer">
+                    <span class="card__price">34 990 ₽</span>
+                    <button class="card__btn">В корзину</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card__media card__media--red">Часы</div>
+                <h3 class="card__title">Умные часы Fit</h3>
+                <p class="card__desc">AMOLED, GPS, до 7 дней работы.</p>
+                <div class="card__footer">
+                    <span class="card__price">18 990 ₽</span>
+                    <button class="card__btn">В корзину</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card__media card__media--teal">Колонка</div>
+                <h3 class="card__title">Колонка Sound</h3>
+                <p class="card__desc">360°, Bluetooth 5.3, влагозащита.</p>
+                <div class="card__footer">
+                    <span class="card__price">7 990 ₽</span>
+                    <button class="card__btn">В корзину</button>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 «Техника». Почта: shop@tehnika.ru · Тел.: +7 (999) 123-45-67</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
